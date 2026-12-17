@@ -1,12 +1,12 @@
 # NovaNet
 
-Share everyday thoughts, photos, longer stories, links, videos, and code on a website you control. NovaNet brings the easy posting feel of social media to your own space on the web. Friends can visit your site or follow along in their favourite RSS reader.
+NovaNet brings the easy posting feel of social media to a website you own and control. Friends can visit your site or follow along in their favourite RSS reader.
 
-**[Get the iOS app · Join the public beta](https://testflight.apple.com/join/9RnSC4ZP)** · **[Create your website](https://github.com/mbehan/novanet-template/generate)**
-
-See NovaNet in the wild: **[mbehan.com](https://mbehan.com)** is Michael Behan's personal website, powered by NovaNet.
+**[Get the iOS app · Join the public beta](https://testflight.apple.com/join/9RnSC4ZP)**
 
 ![A colourful NovaNet sample website with a personal profile, pastel post cards, a landscape photo, and a code snippet](.github/images/website-colourful.png)
+
+See NovaNet in the wild: **[mbehan.com](https://mbehan.com)** is my personal website, made with NovaNet.
 
 ## From an idea to your own website
 
